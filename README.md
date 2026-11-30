@@ -1,6 +1,6 @@
 # Earth & Planetary Science — Personal Website
 
-A responsive, minimalist academic portfolio inspired by the structure of the reference site at https://tommasoguarnaccia04.github.io/. Built with plain HTML, CSS and a small amount of JavaScript, so it works directly with GitHub Pages and needs no build tools.
+Welcome to my academic portfolio. This page highlights key projects completed during my studies at the University of Manchester and Arizona State University, showcasing my expertise in planetary science, GIS spatial analysis, and field mapping.
 
 ## Files
 
